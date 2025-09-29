@@ -1,0 +1,63 @@
+{
+  "courses": {
+    "ds1": {
+      "title": "DS-1 (Data Science Basics)",
+      "content": "This is an introductory course on DS-1. It covers the foundations of data collection, processing, and analysis. Students will learn about data types, structures, and how to prepare data for analysis.",
+      "video": "https://www.youtube.com/embed/rfscVS0vtbw",
+      "quiz": [
+        {
+          "question": "What does DS-1 primarily focus on?",
+          "options": [
+            "Cooking recipes",
+            "Data collection and analysis",
+            "Playing football",
+            "Painting"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which of the following is a data type?",
+          "options": ["Dog", "Integer", "Car", "House"],
+          "answer": 1
+        },
+        {
+          "question": "Why is data cleaning important?",
+          "options": [
+            "It makes data tasty",
+            "It ensures accuracy and reliability",
+            "It decorates the charts",
+            "It reduces internet usage"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "football": {
+      "title": "Football Fundamentals",
+      "content": "This course explains the basics of football, including rules, positions, and strategies. It is designed for beginners who want to understand the game better.",
+      "video": "https://www.youtube.com/embed/mH0_XpSHkZo",
+      "quiz": [
+        {
+          "question": "How many players are on the field per team in football?",
+          "options": ["5", "7", "11", "15"],
+          "answer": 2
+        },
+        {
+          "question": "What is the main objective in football?",
+          "options": [
+            "To eat snacks",
+            "To score goals",
+            "To run the fastest",
+            "To shout loudly"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which part of the body cannot be used to touch the ball (except goalkeeper)?",
+          "options": ["Feet", "Head", "Hands", "Chest"],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}
